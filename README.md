@@ -21,9 +21,9 @@
 <div align="center">
 
 ### ⚔️ [OpenFrontIO](https://github.com/openfrontio/OpenFrontIO)  Online Browser RTS Game Engine
-**19+ Merged Pull Requests** directly into the upstream core game engine, server architecture, and client rendering pipeline.
+**23 Merged Pull Requests** directly into the upstream core game engine, server architecture, and client rendering pipeline.
 
-[![Merged PRs](https://img.shields.io/badge/Merged%20PRs-19%2B-22c55e?style=for-the-badge&logo=git&logoColor=white)](https://github.com/openfrontio/OpenFrontIO/pulls?q=is%3Apr+author%3Aberkelmali+is%3Amerged)
+[![Merged PRs](https://img.shields.io/badge/Merged%20PRs-23-22c55e?style=for-the-badge&logo=git&logoColor=white)](https://github.com/openfrontio/OpenFrontIO/pulls?q=is%3Apr+author%3Aberkelmali+is%3Amerged)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://github.com/openfrontio/OpenFrontIO)
 [![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)](https://github.com/openfrontio/OpenFrontIO)
 [![WebSocket](https://img.shields.io/badge/WebSocket-Realtime-orange?style=for-the-badge)](https://github.com/openfrontio/OpenFrontIO)
@@ -32,10 +32,10 @@
 
 | Category | Key Merged Works & Innovations | PR Links |
 |:---|:---|:---:|
-| 🛡️ **Security & Reliability** | **Desync DoS Vulnerability Patch**: Resolved critical state desynchronization via strict majority consensus logic. Fixed WebSocket teardown crashes and protected IPC broadcast streams against connection drops. | [#3956](https://github.com/openfrontio/OpenFrontIO/pull/3956) · [#3936](https://github.com/openfrontio/OpenFrontIO/pull/3936) · [#3939](https://github.com/openfrontio/OpenFrontIO/pull/3939) |
-| 🚀 **Core Game Logic & Math** | **In-flight MIRV & Warhead Cancellation**: Dynamic tactical intercept cancellation upon diplomatic alliance acceptance. Implemented converge-until-stable algorithms for `handleDeadDefender` cascades and recalculated trade ship spawn matrices per roll level. | [#5054](https://github.com/openfrontio/OpenFrontIO/pull/5054) · [#5015](https://github.com/openfrontio/OpenFrontIO/pull/5015) · [#4890](https://github.com/openfrontio/OpenFrontIO/pull/4890) · [#3940](https://github.com/openfrontio/OpenFrontIO/pull/3940) |
-| 🎨 **Client & Rendering** | **Real-Time Dynamic Coastline Engine**: Synchronized ocean color shifts with instant coastline shader recalculations. Resolved ship visual hostility states and enforced player privacy with strict Anonymous Name propagation in tactical event logs. | [#5107](https://github.com/openfrontio/OpenFrontIO/pull/5107) · [#4377](https://github.com/openfrontio/OpenFrontIO/pull/4377) · [#4017](https://github.com/openfrontio/OpenFrontIO/pull/4017) |
-| ⚙️ **Game Rules & AI** | Fixed defensive post tile capture mechanics (demolish on capture vs ownership transfer flaw) and patched bot self-invasion loops. | [#4016](https://github.com/openfrontio/OpenFrontIO/pull/4016) · [#4014](https://github.com/openfrontio/OpenFrontIO/pull/4014) |
+| 🛡️ **Security & Reliability** | **SnapshotCodec Bounds Checking & Desync DoS Patch**: Added array/object count bounds-checks against malformed/truncated snapshots in `SnapshotCodec`, resolved Desync DoS via strict majority consensus, removed duplicate `express.json()` middleware, and guarded WebSocket `readyState`/disconnect crashes. | [#6526](https://github.com/openfrontio/OpenFrontIO/pull/6526) · [#3956](https://github.com/openfrontio/OpenFrontIO/pull/3956) · [#3947](https://github.com/openfrontio/OpenFrontIO/pull/3947) · [#3939](https://github.com/openfrontio/OpenFrontIO/pull/3939) · [#3936](https://github.com/openfrontio/OpenFrontIO/pull/3936) · [#3879](https://github.com/openfrontio/OpenFrontIO/pull/3879) |
+| 🚀 **Core Engine & Gameplay Logic** | **Execution & Balance Integrity**: Restricted `DeleteUnitExecution` to unmarked structures (preventing deletion of in-flight units/nukes or newly captured structures), floored transport ship troops & rejected 0-troop launches, computed donation goodwill/relation from actual sender balance, cancelled in-flight MIRVs/warheads on alliance acceptance, recalculated `PortExecution` trade ship spawn rates per roll, preserved null gold in `DonateGoldExecution`, implemented converge-until-stable `handleDeadDefender`, and fixed MIRV separation calc. | [#6525](https://github.com/openfrontio/OpenFrontIO/pull/6525) · [#6524](https://github.com/openfrontio/OpenFrontIO/pull/6524) · [#6523](https://github.com/openfrontio/OpenFrontIO/pull/6523) · [#5054](https://github.com/openfrontio/OpenFrontIO/pull/5054) · [#5015](https://github.com/openfrontio/OpenFrontIO/pull/5015) · [#4892](https://github.com/openfrontio/OpenFrontIO/pull/4892) · [#4890](https://github.com/openfrontio/OpenFrontIO/pull/4890) · [#3940](https://github.com/openfrontio/OpenFrontIO/pull/3940) |
+| 🎨 **Client, Rendering & UX** | **Dynamic Coastline & Privacy Enforcement**: Synchronized ocean color shifts with instant coastline shader recalculations, prevented trade-friendly ships from rendering as hostile red warships, enforced Anonymous Names in tactical event logs, and resolved i18n/UI issues. | [#5107](https://github.com/openfrontio/OpenFrontIO/pull/5107) · [#4923](https://github.com/openfrontio/OpenFrontIO/pull/4923) · [#4377](https://github.com/openfrontio/OpenFrontIO/pull/4377) · [#4021](https://github.com/openfrontio/OpenFrontIO/pull/4021) · [#4017](https://github.com/openfrontio/OpenFrontIO/pull/4017) · [#3946](https://github.com/openfrontio/OpenFrontIO/pull/3946) |
+| ⚙️ **Game Rules & AI** | Fixed defensive post tile capture mechanics (demolish on capture instead of ownership transfer) and patched bot self-invasion loops. | [#4016](https://github.com/openfrontio/OpenFrontIO/pull/4016) · [#4014](https://github.com/openfrontio/OpenFrontIO/pull/4014) |
 
 ---
 
@@ -63,19 +63,19 @@ C11 · Python 3.10+ · Linux Kernel · X11 · FreeType · CMake · QEMU
 </td>
 <td width="50%" valign="top">
 
-### ⚡ [Discord-DNS](https://github.com/berkelmali/Discord-DNS) `v3.6`
-*Native WinDivert DPI Bypass & Encrypted DNS Orchestration Engine*
+### ⚡ [NetFire-DNS](https://github.com/berkelmali/NetFire-DNS) `v3.10.1`
+*Native WinDivert DPI Bypass, Split-DNS & Encrypted DoH Orchestration Suite*
 
-[![Version](https://img.shields.io/badge/Release-v3.6-0ea5e9?style=flat-square&logo=github)](https://github.com/berkelmali/Discord-DNS/releases)
-[![Build](https://img.shields.io/badge/WinDivert-2.2-green?style=flat-square)](https://github.com/berkelmali/Discord-DNS)
-[![Stars](https://img.shields.io/github/stars/berkelmali/Discord-DNS?style=flat-square&color=3b82f6)](https://github.com/berkelmali/Discord-DNS)
+[![Version](https://img.shields.io/badge/Release-v3.10.1-0ea5e9?style=flat-square&logo=github)](https://github.com/berkelmali/NetFire-DNS/releases)
+[![Build](https://img.shields.io/badge/WinDivert-2.2-green?style=flat-square)](https://github.com/berkelmali/NetFire-DNS)
+[![Stars](https://img.shields.io/github/stars/berkelmali/NetFire-DNS?style=flat-square&color=3b82f6)](https://github.com/berkelmali/NetFire-DNS)
 
-- **Native DPI Bypass Engine**: Fully standalone (no GoodbyeDPI dependency); built-in packet surgery for IPv4/IPv6, TCP window sizing, and TLS ClientHello SNI fragmentation.
-- **Layered Diagnostics**: Multi-tier network obstacle diagnosis (`dns_hijack`, `sni_rst`, `sni_timeout`, `tcp_blocked`).
-- **Resilient DoH Proxy**: Integrated 127.0.0.1:53 DNS-over-HTTPS resolver with automated multi-provider latency benchmarking and watchdog failover.
+- **Native DPI Bypass & Strategy Finder**: Standalone WinDivert 2.2 packet engine (no external GoodbyeDPI process) performing TLS ClientHello SNI splitting, fake packet injection, and out-of-order segmentation, paired with an automated profiler that validates bypass strategies against real TLS handshakes.
+- **Encrypted Local DoH & Split-DNS**: Built-in `127.0.0.1:53` / `::1` DNS-over-HTTPS resolver with corporate/campus split-DNS routing (preventing internal domain leaks to public resolvers) and multi-provider latency benchmarking.
+- **Zero-Touch Startup & Safe Failover**: Silent launch with background adapter discovery (`~2.8s` paint), Heartbeat Guard failover, safe DHCP restoration on exit (preserving VPN/WSL/Docker adapters), and one-click diagnostic proof reports.
 
 ```
-Python · WinDivert 2.2 · Ctypes · Network Packet Surgery · DoH · CustomTkinter
+Python · WinDivert 2.2 · DoH · Split-DNS · Network Packet Surgery · CustomTkinter
 ```
 
 </td>
@@ -83,14 +83,14 @@ Python · WinDivert 2.2 · Ctypes · Network Packet Surgery · DoH · CustomTkin
 <tr>
 <td width="50%" valign="top">
 
-### 🛡️ [NotificationKeeper](https://github.com/berkelmali/NotificationKeeper) `v1.0.0`
+### 🛡️ [NotificationKeeper](https://github.com/berkelmali/NotificationKeeper) `v2.0.3`
 *Zero-Cloud Android Vault with Heuristic Recall Detection & Code Shredding*
 
-[![Version](https://img.shields.io/badge/Release-v1.0.0-emerald?style=flat-square&logo=android)](https://github.com/berkelmali/NotificationKeeper)
+[![Version](https://img.shields.io/badge/Release-v2.0.3-emerald?style=flat-square&logo=android)](https://github.com/berkelmali/NotificationKeeper)
 [![Room DB](https://img.shields.io/badge/Database-Room%20v7-blueviolet?style=flat-square)](https://github.com/berkelmali/NotificationKeeper)
 [![Stars](https://img.shields.io/github/stars/berkelmali/NotificationKeeper?style=flat-square&color=3b82f6)](https://github.com/berkelmali/NotificationKeeper)
 
-- **Military-Grade Security**: AES-256-CBC vault backups derived with PBKDF2-HMAC-SHA256 (120,000 iterations), combined with native Android BiometricPrompt auth.
+- **Material 3 Vault & Resilient Listener**: Messenger-style Chats view with Material 3 UI, AES-256-CBC vault backups derived with PBKDF2-HMAC-SHA256 (120,000 iterations), PIN + native BiometricPrompt auth, and auto-reconnecting `NotificationListenerService`.
 - **Recall Radar™**: Heuristic detection engine flagging silently retracted and deleted push notifications in real time.
 - **Code Shredder**: Auto-destruct background worker destroying ephemeral OTP/2FA verification tokens once expired.
 
@@ -120,9 +120,8 @@ Vanilla JavaScript · Machine Learning · Astronomical Ephemeris · Capacitor ·
 </tr>
 </table>
 
-### 🎮 Additional Highlights
-- 🧠 **[Unity-AI-Dialogue-Tool](https://github.com/berkelmali/Unity-AI-Dialogue-Tool)** `v1.0`: Custom Unity Editor extension for asynchronous AI-powered procedural NPC dialogue generation with strict JSON schema serialization. *(C# · Unity Editor API)*
-- 🃏 **[ERS-Multiplayer-game](https://github.com/berkelmali/ERS-Multiplayer-game)**: Real-time multiplayer card engine with low-latency event synchronization and state reconciliation. *(JavaScript · WebSockets)*
+### 🧩 Additional Highlights
+- 📋 **[Vertex_Kanban](https://github.com/berkelmali/Vertex_Kanban)**: Modular zero-dependency Kanban SPA with multi-project workspaces, drag-and-drop task lifecycle, ID-linked notification & deadline reminder feed, fuzzy search/filtering, and multi-user partitioned persistence. *(JavaScript ES6+ · HTML5 · CSS3)*
 - 🗄️ **[SQL_FPDMS](https://github.com/berkelmali/SQL_FPDMS)** & **[SQL_University_DBMS](https://github.com/berkelmali/SQL_University_DBMS)**: Relational database architecture, normalized schemas, and high-performance transactional procedures. *(PostgreSQL / T-SQL)*
 
 ---
