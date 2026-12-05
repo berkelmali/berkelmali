@@ -101,16 +101,17 @@ Flutter · Dart · Kotlin Native Bridge · Android Jetpack WorkManager · Room D
 </td>
 <td width="50%" valign="top">
 
-### 🌙 [Lunaris](https://github.com/berkelmali/Lunaris) `v3.0`
+### 🌙 [Lunaris](https://github.com/berkelmali/Lunaris) `v2.3.2`
 *Deterministic Ephemeris & 17-Layer ML Engine for Celestial Prediction*
 
-[![Version](https://img.shields.io/badge/Release-v3.0-f59e0b?style=flat-square&logo=javascript)](https://github.com/berkelmali/Lunaris)
+[![Version](https://img.shields.io/badge/Release-v2.3.2-f59e0b?style=flat-square&logo=javascript)](https://github.com/berkelmali/Lunaris/releases)
+[![Live](https://img.shields.io/badge/Live-lunaris.web.app-7B2FBE?style=flat-square&logo=googlechrome&logoColor=white)](https://lunaris.web.app/)
 [![Mobile](https://img.shields.io/badge/Mobile-Capacitor%20(iOS%20%2B%20Android)-blue?style=flat-square&logo=capacitor)](https://github.com/berkelmali/Lunaris)
 [![Stars](https://img.shields.io/github/stars/berkelmali/Lunaris?style=flat-square&color=3b82f6)](https://github.com/berkelmali/Lunaris)
 
-- **Pure JS ML Architecture (v3.0)**: 3-layer Multi-Layer Perceptron (MLP) with Leaky ReLU, natal attention vectors, and spatial cosine similarity with zero external dependencies.
-- **Astronomical Precision**: Keplerian planetary orbits, lunar perturbation modeling (evection, variation), and Gaussian aspect orbs ($\exp(-\Delta\theta^2 / 2\sigma^2)$).
-- **Cross-Platform**: Capacitor-powered Android & iOS deployment with haptic feedback and safe-area optimization.
+- **Pure JS ML Architecture (v3.0) & Neural Tarot (v3.1)**: 3-layer Multi-Layer Perceptron (MLP) with Leaky ReLU, 8D Major Arcana archetype embeddings, natal attention vectors, and spatial cosine similarity with zero external dependencies.
+- **Astronomical Precision**: Keplerian planetary orbits, lunar perturbation modeling (evection, variation), Gaussian aspect orbs ($\exp(-\Delta\theta^2 / 2\sigma^2)$), and full TR/EN/RU localization.
+- **Cross-Platform**: Capacitor-powered Android & iOS deployment alongside live web hosting with haptic feedback and safe-area optimization.
 
 ```
 Vanilla JavaScript · Machine Learning · Astronomical Ephemeris · Capacitor · Firebase
@@ -121,8 +122,9 @@ Vanilla JavaScript · Machine Learning · Astronomical Ephemeris · Capacitor ·
 </table>
 
 ### 🧩 Additional Highlights
-- 📋 **[Vertex_Kanban](https://github.com/berkelmali/Vertex_Kanban)**: Modular zero-dependency Kanban SPA with multi-project workspaces, drag-and-drop task lifecycle, ID-linked notification & deadline reminder feed, fuzzy search/filtering, and multi-user partitioned persistence. *(JavaScript ES6+ · HTML5 · CSS3)*
-- 🗄️ **[SQL_FPDMS](https://github.com/berkelmali/SQL_FPDMS)** & **[SQL_University_DBMS](https://github.com/berkelmali/SQL_University_DBMS)**: Relational database architecture, normalized schemas, and high-performance transactional procedures. *(PostgreSQL / T-SQL)*
+- 📋 **[Vertex_Kanban](https://github.com/berkelmali/Vertex_Kanban)** ([Live Demo](https://vertex-kanban.vercel.app)): Modular zero-dependency Kanban SPA with multi-project workspaces, drag-and-drop task lifecycle, ID-linked notification & deadline reminder feed, fuzzy search/filtering, and multi-user partitioned persistence. *(JavaScript ES6+ · HTML5 · CSS3)*
+- 🎬 **[SQL_FPDMS](https://github.com/berkelmali/SQL_FPDMS)** `v1.0.0`: Film Production Database Management System migrated from Electron to a native **Rust + Tauri v2** Windows `.exe` (`5.25 MB`), connecting to **Neon Serverless PostgreSQL** over HTTPS `/sql` (`rustls`) with real-time financial analytics, executive contracts, and Rust backend session guards. *(Rust · Tauri v2 · Neon PostgreSQL)*
+- 🗄️ **[SQL_University_DBMS](https://github.com/berkelmali/SQL_University_DBMS)**: Relational university database architecture, normalized schemas, and high-performance transactional procedures. *(PostgreSQL / T-SQL)*
 
 ---
 
@@ -133,6 +135,7 @@ Vanilla JavaScript · Machine Learning · Astronomical Ephemeris · Capacitor ·
 ### Core & Systems Programming
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
@@ -143,6 +146,7 @@ Vanilla JavaScript · Machine Learning · Astronomical Ephemeris · Capacitor ·
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri_v2-24C8D8?style=for-the-badge&logo=tauri&logoColor=black)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
